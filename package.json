@@ -1,0 +1,1 @@
+{"name":"playcallerbot","private":true,"scripts":{"test":"node --test","build":"node build.mjs"}}
