@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Brian Flores",
+    "team": "Minnesota Vikings",
+    "league": "NFL",
+    "side": "defense",
+    "period": "2023–24",
+    "role": "caller",
+    "concept": "Six-man surface with zone behind it",
+    "evidence": "Flores can put six defenders on the line while retaining zone answers underneath. The front alone does not tell the quarterback how many are coming.",
+    "situation": "Third and 6",
+    "hypothesis": "If the back stays in and two threats drop, the offense may send only four receivers into seven defenders. A quick throw into the apparent vacancy can run into a dropping linebacker.",
+    "filmCheck": "Count rushers, locate the back and track who occupies the hot route. Separate true all-out pressure.",
+    "sources": [
+      "https://www.vikings.com/news/espn-deep-dive-brian-flores-innovations-with-defense",
+      "https://www.vikings.com/news/blake-cashman-ivan-pace-jr-kamu-grugier-hill-green-dot-lions-week-7"
+    ]
+  },
+  {
+    "name": "Kyle Shanahan",
+    "team": "San Francisco 49ers",
+    "league": "NFL",
+    "side": "offense",
+    "period": "2017",
+    "role": "caller",
+    "concept": "21 personnel, play-action and bootlegs",
+    "evidence": "Two backs and one tight end give Shanahan multiple run paths and a way to move the pocket off similar backfield action.",
+    "situation": "Second and 4",
+    "hypothesis": "If the backside end chases the run, the quarterback can escape outside. An end who stays home can force an early throw.",
+    "filmCheck": "Compare the end’s first two steps on paired runs and boots. Record the fullback’s alignment and release.",
+    "sources": [
+      "https://blogs.usafootball.com/blog/5275/rcfamilies.com",
+      "https://www.49ers.com/news/5-notes-from-kyle-shanahan-s-combine-press-conference-18601887",
+      "https://westcoastfootball.substack.com/p/49ers-film-room-play-action-sequencing-part-2a"
+    ]
+  },
+  {
+    "name": "Sean McVay",
+    "team": "Los Angeles Rams",
+    "league": "NFL",
+    "side": "offense",
+    "period": "2025",
+    "role": "caller",
+    "concept": "13 personnel with flexible tight ends",
+    "evidence": "The Rams expanded their three-tight-end package as the group developed. A defense has to decide how much size to put on the field before seeing the formation.",
+    "situation": "First and 10",
+    "hypothesis": "If a defense substitutes a linebacker for a corner, splitting a tight end wide could expose a coverage mismatch. A nickel response may leave a lighter edge.",
+    "filmCheck": "Track tight end splits, defensive substitutions and whether the offense stays heavy after a successful play.",
+    "sources": [
+      "https://www.therams.com/news/feature-terrance-ferguson-s-growth-aiding-rams-ability-to-use-more-multi-tight-end-formations",
+      "https://www.therams.com/news/transcript-mcvay-talks-at-league-meeting-18695401"
+    ]
+  },
+  {
+    "name": "Andy Reid",
+    "team": "Kansas City Chiefs",
+    "league": "NFL",
+    "side": "offense",
+    "period": "Super Bowl LVII",
+    "role": "game example",
+    "concept": "Short motion with Travis Kelce",
+    "evidence": "Reid moved Travis Kelce short distances before the snap to change how Philadelphia had to account for him. This is one game example.",
+    "situation": "Inside the 10",
+    "hypothesis": "If defenders exchange assignments on motion, a change of direction could leave the flat open. Check whether defenders stay attached before assuming a free release.",
+    "filmCheck": "Distinguish motion that continues across the formation from a return motion. Record the defender responsible for the flat.",
+    "sources": [
+      "https://www.arrowheadpride.com/2023/2/15/23600416/chiefs-eagles-super-bowl-lvii-andy-reid-dominated-philadelphia-halftime"
+    ]
+  },
+  {
+    "name": "Ben Johnson",
+    "team": "Chicago Bears",
+    "league": "NFL",
+    "side": "offense",
+    "period": "2025",
+    "role": "caller",
+    "concept": "Run direction tied to personnel",
+    "evidence": "Chicago leaned toward the right side behind Jonah Jackson and Darnell Wright. Treat that as a clue about this line rather than a permanent preference.",
+    "situation": "Third and 2",
+    "hypothesis": "If opponents start shading the front toward those blockers, the opposite edge may become easier to attack. A change at right tackle would weaken the original premise.",
+    "filmCheck": "Separate designed direction from a cutback and compare the same line combinations against similar fronts.",
+    "sources": [
+      "https://abc7chicago.com/post/ben-johnsons-bears-offense-works-2026-expectations/19701954/",
+      "https://chicago.suntimes.com/bears/2025/11/26/with-coach-ben-johnson-calling-bears-offense-theyre-anything-but-predictable"
+    ]
+  },
+  {
+    "name": "Mike Macdonald",
+    "team": "Seattle Seahawks",
+    "league": "NFL",
+    "side": "defense",
+    "period": "2024 installation",
+    "role": "announced plan",
+    "concept": "Multiple pressure paths from familiar fronts",
+    "evidence": "Macdonald brought a system from Baltimore in which defenders can trade rush responsibilities. Seattle announced he would initially handle calls. The scheme evidence comes from Baltimore.",
+    "situation": "Third and 7",
+    "hypothesis": "If protection slides toward a familiar threat, changing the fourth rusher could isolate a back against an edge defender without sacrificing a coverage player.",
+    "filmCheck": "Compare identical fronts. Log who drops, where the center turns and whether the replacement rusher gets picked up.",
+    "sources": [
+      "https://sports.mynorthwest.com/bump-and-stacy/seattle-seahawks-what-separates-new-coach-mike-macdonald",
+      "https://www.seahawks.com/news/seahawks-announce-seven-additions-to-2024-coaching-staff"
+    ]
+  },
+  {
+    "name": "Vic Fangio",
+    "team": "Philadelphia Eagles",
+    "league": "NFL",
+    "side": "defense",
+    "period": "Philadelphia tenure",
+    "role": "caller",
+    "concept": "Two-high shells and weak rotation",
+    "evidence": "Fangio’s coverage family includes showing two deep safeties before rotating toward the weaker receiving side into three-deep coverage.",
+    "situation": "Second and 8 against trips",
+    "hypothesis": "A quarterback expecting the isolated receiver to have room underneath may find a safety arriving in that window. The opposite seam depends on how the middle defender rotates.",
+    "filmCheck": "Identify passing strength, both safety paths and who carries the inside vertical route. Separate true split-field coverage.",
+    "sources": [
+      "https://www.matchquarters.com/p/fangio-cover-9-eagles-two-high-disguise",
+      "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-notebook-why-vic-fangio-might-have-to-start-calling-games-differently/760981/"
+    ]
+  },
+  {
+    "name": "Steve Sarkisian",
+    "team": "Texas Longhorns",
+    "league": "NCAA D1",
+    "side": "offense",
+    "period": "Texas installation",
+    "role": "caller",
+    "concept": "Power runs, RPOs, shot plays and mesh",
+    "evidence": "Sarkisian pairs downhill runs with perimeter throws. If defenders begin triggering downhill, play-action can attack the space behind them. Crossing routes offer another answer against man coverage.",
+    "situation": "Second and 3",
+    "hypothesis": "A safety driving on the run fake can open a deep crossing route. If he stays deep, the offense may have the numbers to run again.",
+    "filmCheck": "Log the conflict defender and protection. Separate a designed shot from a run with an attached throw.",
+    "sources": [
+      "https://www.on3.com/teams/texas-longhorns/news/gameplan-steve-sarkisian-offense-101/",
+      "https://www.on3.com/teams/texas-longhorns/news/steve-sarkisian-on-why-he-prefers-to-be-the-play-caller/"
+    ]
+  },
+  {
+    "name": "Lincoln Riley",
+    "team": "USC Trojans",
+    "league": "NCAA D1",
+    "side": "offense",
+    "period": "USC tenure",
+    "role": "caller",
+    "concept": "Guard-tackle counter and screen complements",
+    "evidence": "Riley uses the pulling guard and tackle action associated with counter to sell a run before delivering a screen.",
+    "situation": "First and 10",
+    "hypothesis": "When linebackers chase the pullers, the screen can exploit the space they leave. A perimeter defender who stays outside can force it back inside.",
+    "filmCheck": "Record pull direction, screen destination and whether the overhang defender follows the run action.",
+    "sources": [
+      "https://spreadoffensefootball.com/how-usc-uses-gt-counter-in-their-screen-game/",
+      "https://www.on3.com/teams/usc-trojans/news/everything-lincoln-riley-said-after-uscs-34-32-loss-to-the-utah-utes/"
+    ]
+  },
+  {
+    "name": "Glenn Schumann",
+    "team": "Georgia Bulldogs",
+    "league": "NCAA D1",
+    "side": "defense",
+    "period": "2022–25",
+    "role": "caller",
+    "concept": "Flexible safety roles by situation",
+    "evidence": "Schumann described evaluating which safeties can cover receivers, play deep or pressure before assigning early-down and third-down roles.",
+    "situation": "Third and 5 against a slot receiver",
+    "hypothesis": "If the same safety can cover the slot and rush, the offense may have to identify his replacement after the snap. A specialist substitution could reveal the plan earlier.",
+    "filmCheck": "Compare safety substitutions and slot assignments with the same offensive grouping on early downs and third down.",
+    "sources": [
+      "https://www.on3.com/teams/georgia-bulldogs/news/for-glenn-schumann-adaptability-and-change-key-for-georgia-defense/",
+      "https://georgiadogs.com/documents/download/2026/6/3/25FB_MediaGuide-1.pdf#page=26"
+    ]
+  },
+  {
+    "name": "Brent Venables",
+    "team": "Oklahoma Sooners",
+    "league": "NCAA D1",
+    "side": "defense",
+    "period": "2025",
+    "role": "caller",
+    "concept": "Interior twists and pressure combinations",
+    "evidence": "Venables resumed defensive calls in 2025. The Auburn game provides an example of linemen crossing paths to test how blockers pass off assignments.",
+    "situation": "Third and 8",
+    "hypothesis": "If a guard follows the first penetrator too far, a looping rusher can enter the vacated gap. A line that exchanges cleanly can leave the looper taking a long route.",
+    "filmCheck": "Separate line games from extra rushers. Identify the penetrator, looper and protection exchange before attributing a sack.",
+    "sources": [
+      "https://www.matchquarters.com/p/oklahoma-defense-auburn-film-breakdown-2025",
+      "https://www.si.com/college/oklahoma/football/why-oklahoma-coach-brent-venables-is-taking-over-defensive-playcalling-in-202-01jnkzq428br"
+    ]
+  },
+  {
+    "name": "Jeff Monken",
+    "team": "Army Black Knights",
+    "league": "NCAA D1",
+    "side": "offense",
+    "period": "2016",
+    "role": "system only",
+    "concept": "Flexbone option with gap blocking",
+    "evidence": "Army mixed gap blocking into its option attack. This entry describes the head coach’s system. Individual headset responsibility remains unverified.",
+    "situation": "Third and 2",
+    "hypothesis": "A defense widening to defend the pitch may leave room inside. Interior penetration can disrupt the exchange before the perimeter read develops.",
+    "filmCheck": "Separate designed inside runs from option gives. Identify any unblocked read defender and the pitch relationship.",
+    "sources": [
+      "https://www.elevenwarriors.com/college-football/film-study/2017/06/83026/film-study-armys-flexbone-offense-gives-defenses-more-to-worry-about-than-just-the-triple-option"
+    ]
+  },
+  {
+    "name": "Will Stein",
+    "team": "Oregon Ducks",
+    "league": "NCAA D1",
+    "side": "offense",
+    "period": "Oregon tenure",
+    "role": "caller",
+    "concept": "Spread spacing with varied personnel",
+    "evidence": "Stein described combining pro-style ideas with spread formations, run-pass options and designed play-action while changing personnel groups.",
+    "situation": "Second and 5",
+    "hypothesis": "If the overhang defender squeezes inside, an attached throw may be available. A late safety rotation can take it away after the initial read.",
+    "filmCheck": "Compare the same run action across personnel groups. Track line release and quarterback timing before classifying an RPO.",
+    "sources": [
+      "https://www.on3.com/teams/oregon-ducks/news/will-stein-breaks-down-his-offensive-philosophy/",
+      "https://www.on3.com/teams/oregon-ducks/news/will-stein-we-just-find-a-way/"
+    ]
+  },
+  {
+    "name": "Jim Knowles",
+    "team": "Ohio State Buckeyes",
+    "league": "NCAA D1",
+    "side": "defense",
+    "period": "2023 opening games",
+    "role": "caller",
+    "concept": "Nickel personnel and opponent-specific coverage",
+    "evidence": "Knowles linked his calls to the player at nickel. Ohio State leaned on man coverage when Indiana unexpectedly used option football.",
+    "situation": "Third and 4 against a mobile quarterback",
+    "hypothesis": "Man coverage can leave defenders facing away from a scrambling quarterback. A dedicated tracker would change that risk.",
+    "filmCheck": "Identify the nickel, coverage after motion and who owns the quarterback. Compare against other option opponents.",
+    "sources": [
+      "https://www.elevenwarriors.com/ohio-state-football/film-study/2023/09/140792/film-study-will-ohio-states-defense-remain-dominant-as-it-looked-in-the-first-two-games-of-2023?PageSpeed=noscript"
+    ]
+  },
+  {
+    "name": "Steve Spagnuolo",
+    "team": "Kansas City Chiefs",
+    "league": "NFL",
+    "side": "defense",
+    "period": "2024 postseason and related analysis",
+    "role": "caller",
+    "concept": "Corner pressure on critical downs",
+    "evidence": "Spagnuolo is willing to send a defensive back from outside the protection on a high-leverage down. The quarterback must identify who replaces the blitzer in coverage.",
+    "situation": "Third and 6",
+    "hypothesis": "If the back scans inside first, the corner may have a clean path. A quick throw toward the vacated receiver only works if the rotating defender arrives late.",
+    "filmCheck": "Record corner depth, back alignment and the replacement defender. Compare pressure with bluff calls from the same look.",
+    "sources": [
+      "https://www.footballfilmroom.com/p/always-beware-of-the-corner-blitz",
+      "https://www.si.com/nfl/fans-praised-chiefs-steve-spagnuolo-bold-play-call-corner-blitz-stop-vs-bills"
+    ]
+  },
+  {
+    "name": "Ryan Grubb",
+    "team": "Alabama Crimson Tide",
+    "league": "NCAA D1",
+    "side": "offense",
+    "period": "2025 spring",
+    "role": "stated intent",
+    "concept": "Aggressive approach within an inherited offense",
+    "evidence": "Grubb and receiver Germie Bernard described an aggressive approach within Kalen DeBoer’s existing system. Those comments alone do not establish a preferred route or formation.",
+    "situation": "First and 10 after midfield",
+    "hypothesis": "One possible expression of aggression is a protected deep shot. Another is attacking underneath with extra receivers. They create different risks against pressure.",
+    "filmCheck": "Compare route depth and number of blockers retained against similar defenses. Leave the preferred concept open until verified.",
+    "sources": [
+      "https://tdalabamamag.com/2025/03/10/how-ryan-grubb-is-making-changes-in-deboers-alabama-offense/",
+      "https://rolltide.com/sports/football/roster/coaches/ryan-grubb/1693"
+    ]
+  }
+]
